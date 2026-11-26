@@ -1,0 +1,4 @@
+project_id = "baby-merchant"
+
+[functions.register-player]
+verify_jwt = false
